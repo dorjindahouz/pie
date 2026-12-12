@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mongolia private motorcycle expedition one-pager</title>
+<style>
+  :root {
+    --ink: #14181A;
+    --ink-soft: #3A4042;
+    --paper: #F4F0E6;
+    --card: #FDFBF6;
+    --line: #D9D0BC;
+    --muted: #5B6062;
+    --gold: #B8902F;
+    --gold-text: #7A5C14;
+    --gold-on-dark: #E3BC5E;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1240px; background: var(--paper); }
+  body {
+    font-family: Inter, sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+  ul { list-style: none; }
+  .page { width: 1240px; position: relative; overflow: hidden; }
+  .mono { font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .12em; font-weight: 600; }
+
+  /* Hero */
+  .hero { position: relative; background: var(--ink); color: var(--paper); padding: 56px 72px 132px; overflow: hidden; }
+  .hero svg { position: absolute; inset: 0; width: 1240px; height: 100%; }
+  .hero > *:not(svg) { position: relative; }
+  .kicker { font-size: 15px; color: var(--gold-on-dark); }
+  h1 {
+    font-family: 'Inter Display', Inter, sans-serif;
+    font-weight: 900; font-size: 94px; line-height: .9; letter-spacing: -.015em;
+    text-transform: uppercase; margin-top: 18px;
+  }
+  .lede { margin-top: 26px; font-size: 27px; line-height: 1.3; color: rgba(244,240,230,.9); max-width: 640px; }
+
+  /* Stats */
+  .stats { position: relative; z-index: 2; margin: -84px 72px 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .tile { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 22px 24px; box-shadow: 0 12px 28px rgba(20,24,26,.15); }
+  .tile .label { font-size: 12.5px; color: var(--muted); }
+  .tile .value { font-family: 'Inter Display', Inter, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.1; margin-top: 8px; white-space: nowrap; }
+
+  /* Cards */
+  .grid { margin: 48px 72px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 40px 56px; }
+  h2 { display: flex; align-items: center; gap: 12px; font-size: 15px; margin-bottom: 16px; }
+  h2 b { color: var(--gold-text); }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .card li { position: relative; padding-left: 26px; font-size: 23px; line-height: 1.3; }
+  .card li + li { margin-top: 12px; }
+  .card li::before { content: ""; position: absolute; left: 0; top: 11px; width: 10px; height: 10px; border-radius: 50%; background: var(--gold); }
+
+  /* Money and risks */
+  .bottom { margin: 48px 72px 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 56px; }
+  .money { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 0 48px; }
+  .money .value { font-family: 'Inter Display', Inter, sans-serif; font-weight: 800; font-size: 46px; line-height: 1; white-space: nowrap; }
+  .money .label { font-size: 19px; color: var(--ink-soft); margin-top: 8px; }
+  .money-note { grid-column: 1 / -1; font-size: 16px; color: var(--muted); margin-top: 16px; }
+  .risks li { display: grid; grid-template-columns: 112px 1fr; align-items: baseline; font-size: 20px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .risks li:first-child { padding-top: 0; }
+  .risks li:last-child { border-bottom: 0; }
+  .risks b { font-weight: 700; }
+  .risks span { color: var(--ink-soft); }
+
+  /* Ask */
+  .ask { margin: 56px 72px 0; background: var(--ink); color: var(--paper); border-radius: 8px; padding: 34px 40px; }
+  .ask .label { font-size: 14px; color: var(--gold-on-dark); }
+  .ask .text { font-family: 'Inter Display', Inter, sans-serif; font-weight: 800; font-size: 38px; line-height: 1.12; margin-top: 10px; }
+  footer { margin: 18px 72px 48px; font-size: 14px; line-height: 1.45; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <svg viewBox="0 0 1240 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" stop-color="#fff" stop-opacity=".25"/>
+          <stop offset=".55" stop-color="#fff" stop-opacity=".5"/>
+          <stop offset=".75" stop-color="#fff" stop-opacity="1"/>
+        </linearGradient>
+        <mask id="m"><rect width="1240" height="520" fill="url(#fade)"/></mask>
+      </defs>
+      <g id="contours" mask="url(#m)" fill="none" stroke="#F4F0E6" stroke-linecap="round"></g>
+      <path d="M1090,178 C1056,262 1014,300 940,294 C872,288 822,250 808,192 C800,142 862,106 934,112 C1012,118 1064,118 1090,178 Z"
+            fill="none" stroke="#E3BC5E" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="0.1 10"/>
+      <circle cx="1090" cy="178" r="13" fill="none" stroke="#E3BC5E" stroke-width="1.6"/>
+      <circle cx="1090" cy="178" r="6.5" fill="#E3BC5E"/>
+      <g font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" letter-spacing="1.4" fill="#F4F0E6">
+        <text x="1068" y="183" text-anchor="end">ULAANBAATAR</text>
+        <text x="940" y="324" text-anchor="middle" fill-opacity=".7">BY BIKE AND HELICOPTER</text>
+      </g>
+    </svg>
+    <div class="kicker mono">Mongolia · Private edition · New product</div>
+    <h1>Private Moto<br>Expedition</h1>
+    <p class="lede">Two weeks across Mongolia by bike and helicopter, for one private group of friends.</p>
+  </header>
+
+  <section class="stats">
+    <div class="tile"><div class="label mono">Length</div><div class="value">14 days</div></div>
+    <div class="tile"><div class="label mono">Group</div><div class="value">6–8 riders</div></div>
+    <div class="tile"><div class="label mono">Price per rider</div><div class="value">~$79,000</div></div>
+    <div class="tile"><div class="label mono">Vs. standard trip</div><div class="value">~14× price</div></div>
+  </section>
+
+  <main class="grid">
+    <section class="card">
+      <h2 class="mono"><b>01</b>What</h2>
+      <ul>
+        <li>Ride the Gobi and steppe, fly to the Altai</li>
+        <li>A private luxury camp that moves with you</li>
+        <li>New bikes, and riding gear to keep</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2 class="mono"><b>02</b>What comes with it</h2>
+      <ul>
+        <li>A helicopter with the group every day</li>
+        <li>Doctor, chef, mechanics and film crew</li>
+        <li>A private Naadam and a pro rider as host</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2 class="mono"><b>03</b>Who buys</h2>
+      <ul>
+        <li>Wealthy riders: founders and executives</li>
+        <li>They come as a group of friends</li>
+        <li>One person buys the whole trip</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2 class="mono"><b>04</b>How we sell</h2>
+      <ul>
+        <li>Luxury travel designers bring the client</li>
+        <li>Executive clubs such as YPO chapters</li>
+        <li>A film and a scouting trip, not ads</li>
+      </ul>
+    </section>
+  </main>
+
+  <section class="bottom">
+    <div>
+      <h2 class="mono"><b>05</b>Money</h2>
+      <div class="money">
+        <div><div class="value">$630K</div><div class="label">revenue</div></div>
+        <div><div class="value">$190–270K</div><div class="label">gross profit</div></div>
+        <div class="money-note">One group of 8. Helicopter and camp still need quotes.</div>
+      </div>
+    </div>
+    <div>
+      <h2 class="mono"><b>06</b>The catch</h2>
+      <ul class="risks">
+        <li><b>Demand</b><span>Nobody sells this yet. Unproven.</span></li>
+        <li><b>Trust</b><span>Buyers use known brands. Partner.</span></li>
+        <li><b>Timing</b><span>Film in 2027, sell for 2028.</span></li>
+        <li><b>Liability</b><span>Higher stakes. Insure and get advice.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ask">
+    <div class="label mono">Next step</div>
+    <div class="text">Get quotes, then scout and film the route in 2027.</div>
+  </section>
+
+  <footer>All figures are rough estimates. Price benchmarks: Black Tomato Blink private pop-up camps at $3,650–7,400 per person per night (2017); Silversea Mongolia with helicopter at $30,000+ for 7 days (2018); the top Mongolia motorcycle tour found costs $7,249 for 7 riding days (2027).</footer>
+</div>
+
+<script>
+(function () {
+  // Decorative contour lines: marching squares over a smooth height field.
+  var W = 1240, H = 520, step = 6;
+  var peaks = [
+    [960, 190, 1.00, 240, 140], [1160, 400, 0.80, 190, 130], [770, 360, 0.62, 220, 120],
+    [1200, 50, 0.55, 160, 100], [560, 60, 0.42, 240, 100], [250, 420, 0.50, 280, 130], [60, 100, 0.40, 200, 140]
+  ];
+  function f(x, y) {
+    var v = 0;
+    for (var k = 0; k < peaks.length; k++) {
+      var p = peaks[k];
+      v += p[2] * Math.exp(-(Math.pow((x - p[0]) / p[3], 2) + Math.pow((y - p[1]) / p[4], 2)));
+    }
+    return v + 0.05 * Math.sin(x / 70) + 0.04 * Math.cos(y / 45 + x / 130);
+  }
+  var cols = Math.ceil(W / step), rows = Math.ceil(H / step), g = [];
+  for (var j = 0; j <= rows; j++) { g[j] = []; for (var i = 0; i <= cols; i++) g[j][i] = f(i * step, j * step); }
+  var minor = '', major = '', li = 0;
+  for (var L = 0.12; L < 1.35; L += 0.075, li++) {
+    var d = '';
+    for (j = 0; j < rows; j++) for (i = 0; i < cols; i++) {
+      var a = g[j][i], b = g[j][i + 1], c = g[j + 1][i + 1], e = g[j + 1][i], x = i * step, y = j * step, pts = [];
+      if ((a < L) !== (b < L)) pts.push([x + step * (L - a) / (b - a), y]);
+      if ((b < L) !== (c < L)) pts.push([x + step, y + step * (L - b) / (c - b)]);
+      if ((e < L) !== (c < L)) pts.push([x + step * (L - e) / (c - e), y + step]);
+      if ((a < L) !== (e < L)) pts.push([x, y + step * (L - a) / (e - a)]);
+      for (var q = 0; q + 1 < pts.length; q += 2)
+        d += 'M' + pts[q][0].toFixed(1) + ' ' + pts[q][1].toFixed(1) + 'L' + pts[q + 1][0].toFixed(1) + ' ' + pts[q + 1][1].toFixed(1);
+    }
+    if (li % 4 === 0) major += d; else minor += d;
+  }
+  var ns = 'http://www.w3.org/2000/svg', grp = document.getElementById('contours');
+  [[minor, 0.8, 0.16], [major, 1.3, 0.3]].forEach(function (s) {
+    var p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', s[0]); p.setAttribute('stroke-width', s[1]); p.setAttribute('stroke-opacity', s[2]);
+    grp.appendChild(p);
+  });
+})();
+</script>
+</body>
+</html>
